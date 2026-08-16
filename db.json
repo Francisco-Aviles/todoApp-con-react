@@ -1,0 +1,10 @@
+{
+  "notas": [
+    {
+      "text": "nueva nota",
+      "completed": false,
+      "id": "NXajA-6Ne2s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

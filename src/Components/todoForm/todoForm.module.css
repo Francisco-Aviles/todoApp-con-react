@@ -1,0 +1,25 @@
+.fromContainer{
+    text-align: center;
+
+    form{
+        display: flex;
+        gap: 20px;
+    }
+}
+
+.titulo{
+    margin-bottom: 20px;
+}
+
+.inputNota{
+    flex: 1; /* crece y ocupa el espacio restante, respetando al botón */
+}
+
+.boton{
+    padding: 10px;
+    width: auto;
+    flex-shrink: 0; /* opcional: evita que el botón se encoja si el espacio es reducido */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

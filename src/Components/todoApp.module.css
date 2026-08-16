@@ -1,0 +1,30 @@
+.titulo{
+    font-size: 3rem;
+    color: orange;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.lista_nota{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.note_item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.acciones{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+
+    svg{
+        cursor: pointer;
+    }
+}
